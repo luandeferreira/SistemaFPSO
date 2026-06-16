@@ -1,0 +1,6 @@
+{
+  "name": "Nautilus Semantic Search",
+  "description": "Enterprise B2B semantic search and data catalog ingestion engine with AI standardization, ETL pipelines, and data governance curation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
